@@ -1,0 +1,184 @@
+{
+  "card_version": "v1.1",
+  "account": "小牟玩AI",
+  "account_role": "流量号",
+  "locked_at": "2026-11-27",
+  "source_of_truth": {
+    "cover": "C:/Users/%USERNAME%/Desktop/今日抖音小红书素材/抖音_小牟玩AI/11-27_成片代做避坑/封面_抖音/第27A条_成片代做避坑_封面_竖版3比4.png",
+    "renderer": "full.py",
+    "layout_doc": "D:/Obsidian/%USERNAME%的仓库/mine/ai/自媒体/剪辑排版方案_抄孟德君_2026-11-19.md"
+  },
+
+  "colors": {
+    "bg0":       [9, 10, 14],
+    "bg1":       [18, 21, 28],
+    "card":      [22, 26, 34],
+    "text":      [244, 246, 250],
+    "text_dim":  [122, 134, 152],
+    "red":       [255, 36, 66],
+    "red_deep":  [150, 18, 38],
+    "blue":      [67, 125, 227],
+    "green":     [47, 163, 126]
+  },
+  "color_roles": {
+    "bg0": "画布底",
+    "bg1": "浮层底",
+    "card": "卡片底",
+    "text": "主文字",
+    "text_dim": "次要说明",
+    "red": "强调 / 错误态 / 关键词",
+    "red_deep": "红色描边阴影",
+    "blue": "待定态 / 正确进度 / 辅助点缀，单镜面积不得超过红色",
+    "green": "仅用于成对状态的正确项，不得独立作装饰"
+  },
+  "colors_banned": {
+    "purple": "#8B5CF6",
+    "yellow": "#FBBF24",
+    "cyan": "#00D4FF",
+    "cold_black": "#07090E",
+    "note": "排版方案第31行「不引入紫黄」；用户否决深色科技蓝与科技青"
+  },
+
+  "typography": {
+    "family": "C:/Windows/Fonts/msyhbd.ttc",
+    "family_name": "微软雅黑 Bold",
+    "weights": ["bold"],
+    "scale": {
+      "subtitle": 52,
+      "hero": 116,
+      "hero_small": 54,
+      "card_title": 50,
+      "card_body": 36,
+      "badge": 26,
+      "outro_hook": 44
+    },
+    "note": "全片单一字重，只靠字号与颜色分层。字体无 ✕/✓ 字形，勾叉一律走 check_mark() 折线"
+  },
+
+  "geometry": {
+    "radius_card": 22,
+    "radius_pill": 999,
+    "line_width": 3,
+    "corner_mark": {"x": 58, "y": 58, "len": 96, "width": 3},
+    "safe_bottom": 1450,
+    "pip": {"x": 700, "y": 1190, "w": 340, "h": 500}
+  },
+
+  "motion": {
+    "curve": "ease_out_cubic",
+    "enter": 0.22,
+    "exit": 0.12,
+    "stagger_step": 0.035,
+    "scene_fade": 0.22,
+    "banned_curves": ["spring", "bounce", "elastic", "linear"]
+  },
+
+  "transitions": {
+    "primary": "mask_wipe",
+    "secondary": "red_flash",
+    "banned": ["zoom", "slide_3d", "glitch", "dissolve_noise", "page_curl"]
+  },
+
+  "text_effects": ["字距收拢上浮", "逐字浮现", "打字机出现", "遮罩擦除", "逐行上浮", "逐词错开", "数字滚动", "柔光淡入", "色块衬底滑入"],
+  "subject_effects": ["卡片推入", "遮罩转场", "缩放聚焦", "路径连线", "数据图表生长", "圆形展开", "素材悬浮", "柔光呼吸", "背景模糊推进", "进度条生长"],
+  "bg_effects": ["光斑漂移", "扫描光", "暗角呼吸", "轮廓光", "细线网格流动", "圆形光晕", "柔光呼吸"],
+  "demo_effects": ["关键词卡片", "编号列表", "流程连线", "多轨状态机", "图标标注", "层级展开", "前后对比", "动态图表", "数据仪表", "UI演示", "进度条", "重点框选", "路径动画"],
+
+  "banned_effects": ["液态玻璃", "霓虹脉冲", "故障闪切", "聚光舞台", "3D翻转", "网格变形", "粒子聚字", "画中画浮入", "弹幕式批注", "信息贴纸"],
+
+  "low_frequency_effects": {
+    "list": ["局部放大", "圈选高亮", "放大镜", "路径追踪", "色散光"],
+    "rule": "同一条视频内各最多 1 次；跨条间隔 >= 3 条",
+    "ledger_required": true
+  },
+
+  "components": {
+    "C01": {"fn": "q",          "name": "关键词大字卡", "info_types": ["concept", "conclusion"],
+            "layers": {"text": "字距收拢上浮", "subject": "缩放聚焦", "bg": "光斑漂移", "demo": "关键词卡片"},
+            "min_sec": 1.4, "max_sec": 9.0},
+    "C02": {"fn": "timebar",    "name": "时间成本条", "info_types": ["data", "step"],
+            "layers": {"text": "数字滚动", "subject": "进度条生长", "bg": "暗角呼吸", "demo": "进度条"},
+            "min_sec": 1.5, "max_sec": 6.0},
+    "C03": {"fn": "grid16",     "name": "版本网格", "info_types": ["case"],
+            "layers": {"text": "逐行上浮", "subject": "卡片推入", "bg": "细线网格流动", "demo": "编号列表"},
+            "min_sec": 3.0, "max_sec": 10.0},
+    "C04": {"fn": "tracks",     "name": "多轨状态机", "info_types": ["contrast"],
+            "layers": {"text": "逐词错开", "subject": "柔光呼吸", "bg": "轮廓光", "demo": "多轨状态机"},
+            "min_sec": 2.5, "max_sec": 12.0},
+    "C05": {"fn": "flow",       "name": "流程连线", "info_types": ["step"],
+            "layers": {"text": "逐行上浮", "subject": "路径连线", "bg": "扫描光", "demo": "流程连线"},
+            "min_sec": 2.5, "max_sec": 8.0},
+    "C06": {"fn": "marklist",   "name": "勾叉清单", "info_types": ["concept", "contrast"],
+            "layers": {"text": "逐行上浮", "subject": "卡片推入", "bg": "扫描光", "demo": "图标标注"},
+            "min_sec": 2.5, "max_sec": 8.0},
+    "C07": {"fn": "patchstack", "name": "补丁堆叠", "info_types": ["case", "concept"],
+            "layers": {"text": "逐行上浮", "subject": "卡片推入", "bg": "光斑漂移", "demo": "层级展开"},
+            "min_sec": 2.0, "max_sec": 6.0},
+    "C08": {"fn": "stopcheck",  "name": "停手检查", "info_types": ["step"],
+            "layers": {"text": "逐行上浮", "subject": "卡片推入", "bg": "暗角呼吸", "demo": "编号列表"},
+            "min_sec": 3.0, "max_sec": 12.0},
+    "C09": {"fn": "rebuild",    "name": "重架前后对比", "info_types": ["contrast"],
+            "layers": {"text": "遮罩擦除", "subject": "遮罩转场", "bg": "背景模糊推进", "demo": "前后对比"},
+            "min_sec": 2.0, "max_sec": 6.0},
+    "C10": {"fn": "tokencost",  "name": "成本计数器", "info_types": ["data"],
+            "layers": {"text": "数字滚动", "subject": "数据图表生长", "bg": "暗角呼吸", "demo": "动态图表"},
+            "min_sec": 4.0, "max_sec": 10.0},
+    "C11": {"fn": "gauge",      "name": "环形仪表", "info_types": ["data", "conclusion"],
+            "layers": {"text": "数字滚动", "subject": "圆形展开", "bg": "圆形光晕", "demo": "数据仪表"},
+            "min_sec": 2.5, "max_sec": 8.0},
+    "C12": {"fn": "promptbox",  "name": "指令输入框", "info_types": ["case", "step"],
+            "layers": {"text": "打字机出现", "subject": "素材悬浮", "bg": "扫描光", "demo": "UI演示"},
+            "min_sec": 3.0, "max_sec": 10.0},
+    "C13": {"fn": "outro",      "name": "收口屏", "info_types": ["conclusion"],
+            "layers": {"text": "柔光淡入", "subject": "圆形展开", "bg": "柔光呼吸", "demo": "重点框选"},
+            "min_sec": 1.5, "max_sec": 5.0}
+  },
+
+  "segment_rules": {
+    "types": ["hook", "concept", "step", "contrast", "data", "case", "conclusion"],
+    "type_to_components": {
+      "hook":       ["C01", "C02"],
+      "concept":    ["C01", "C06", "C07"],
+      "step":       ["C05", "C08", "C02"],
+      "contrast":   ["C04", "C09", "C06"],
+      "data":       ["C10", "C11", "C02"],
+      "case":       ["C03", "C07", "C12"],
+      "conclusion": ["C01", "C13", "C11"]
+    },
+    "keywords": {
+      "hook":       ["你有没有", "是不是", "什么情况", "白折腾", "有没有", "你遇到过"],
+      "concept":    ["因为", "靠的是", "其实", "原理", "意思", "说的是", "基础"],
+      "step":       ["第一", "先", "然后", "再", "拆", "重画", "步骤", "怎么做"],
+      "contrast":   ["结果", "反而", "却", "但是", "越改", "越做", "用错", "不对"],
+      "data":       ["版", "小时", "秒", "token", "百分比", "%", "钱", "银子", "次数"],
+      "case":       ["我拿", "举例", "比如", "像我的", "昨天", "我自己"],
+      "conclusion": ["关注我", "所以", "总之", "最后", "记住", "下次"]
+    },
+    "shot_min": 1.5,
+    "shot_max": 6.0,
+    "density_max_per_10s": 3
+  },
+
+  "layers_quota": {"text": [2, 3], "subject": [2, 3], "bg": [1, 2], "demo": [2, 3]},
+
+  "demo_motifs": {
+    "note": "演示层不跟组件 1:1 绑定，收敛到 5 个账号母题；组件只是载体，母题才是账号语法",
+    "状态对比": ["C03", "C04", "C06", "C08"],
+    "层级堆叠": ["C07", "C09"],
+    "量化进度": ["C02", "C10", "C11"],
+    "关键词放大": ["C01", "C13"],
+    "路径演示": ["C05", "C12"]
+  },
+
+  "banned_combos": [
+    "连续 3 镜使用同一 demo 主效",
+    "同一层主效在连续 3 条视频里重复",
+    "单条视频内强效果超过 1 项"
+  ],
+
+  "subtitle": {
+    "size": 52, "y": 1790, "stroke": 5, "stroke_fill": [0, 0, 0],
+    "rule": "关键词用 red，其余 text；单行不超过 14 字，超则拆行"
+  }
+}
+
