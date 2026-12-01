@@ -24,7 +24,7 @@ source: "C:/Users/%USERNAME%/.workbuddy/skills/personal-1on1-coach/SKILL.md"
 ---
 name: personal-1on1-coach
 display_name: 我的一对一教练
-display_name_en: the user's 1-on-1 Coach
+display_name_en: Personal 1-on-1 Coach
 description: 我专属的一对一服务 Skill。当用户提到"帮我规划 / 我该怎么学 / 不知道做什么 / 卡住了 / 复盘 / 求职 / 转行 AI / 自媒体 / 19天计划 / 今天该干嘛"，或任何答案因人而异（需要了解他本人才能回答）的问题时使用。先加载他的个人档案、行为机制与沟通协议，再给出贴合他的具体动作。
 description_zh: 我专属的一对一服务 Skill。适用于规划、学习监督、求职转行、自媒体、每日复盘、卡点排查等场景。加载其个人档案后按严格直接的方式回应，给出两分钟能启动的第一步动作。
 description_en: A dedicated 1-on-1 coaching skill for the user. Use whenever the question is person-specific — planning, study coaching, career switching into AI, content creation, daily review, or "I'm stuck". Loads his personal profile, behavioral mechanisms and communication protocol before answering.
